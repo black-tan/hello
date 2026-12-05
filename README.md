@@ -22,7 +22,7 @@ KEYWORDS
 
 ```yaml
 status: ✅ ONLINE
-uptime: 15+ years
+uptime: 16+ years
 location: Seoul, South Korea
 available_for: Full-time opportunities
 contact_method: email | phone
@@ -59,9 +59,9 @@ technical_skills:
     "birth": "1982-06-11",
     "education": "성균관대학교 정보통신공학부 학사",
     "certificate": "정보통신기사 (10202100425I)",
-    "career_total": "15년 4개월",
-    "current_job": "LINE Pay Plus",
-    "start_date": "2023.05",
+    "career_total": "15년 12개월",
+    "current_job": "삼성SDS",
+    "start_date": "2026.07",
     "email": "na062882@gmail.com",
     "phone": "010-4816-4045"
   },
