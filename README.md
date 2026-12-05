@@ -81,7 +81,8 @@ technical_skills:
 * 🟢 2023.05 ~ 2026.07    LINE Pay Plus
   │                       💸 송금/인출/충전 서비스 운영
   │                       💳 가맹점 서비스 운영
-  │                       📅 Duration: 3년 1개월
+  │                       📅 Duration: 3년 2개월
+  │
 * 🟡 2022.02 ~ 2023.05    LINE Biz Plus  
   │                       🏦 LINE Bank Japan PL (내재화)
   │                       📅 Duration: 1년 3개월
