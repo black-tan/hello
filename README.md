@@ -74,10 +74,14 @@ technical_skills:
 ```
 🌳 COMMIT HISTORY
 ```diff
-* 🟢 2023.05 ~ present    LINE Pay Plus
+* 🔵 2026.07 ~ present    삼성SDS
+  │                       🏦 은행 차세대 제안 (제안서 3건 작성 중)
+  │                       🏗️ 아키텍처·기술 파트 제안
+  │
+* 🟢 2023.05 ~ 2026.07    LINE Pay Plus
   │                       💸 송금/인출/충전 서비스 운영
   │                       💳 가맹점 서비스 운영
-  │
+  │                       📅 Duration: 3년 1개월
 * 🟡 2022.02 ~ 2023.05    LINE Biz Plus  
   │                       🏦 LINE Bank Japan PL (내재화)
   │                       📅 Duration: 1년 3개월
@@ -141,7 +145,25 @@ technical_skills:
 
 📁 PROJECT PORTFOLIO
 
-<summary><h3>🟢 LINE Pay Plus </strong> <code>[2023.05 ~ present]</code></h3>
+<summary><h3>🟢 삼성SDS </strong> <code>[2026.07 ~ present]</code></h3>
+
+```bash
+┌─ Project Info ─────────────────────────────────────────────────┐
+  Period: 2026.07 ~ present (5M)
+  Role: Proposal Architect (제안 아키텍처·기술 파트)
+  Domain: Banking Next-Gen System
+
+  + 은행 차세대 시스템 제안서 3건 작성 (프로젝트 투입 전)
+  + 목표 아키텍처 및 단계적 전환 전략 수립
+  + 레거시 현대화 / 대외기관 연계 / 금융 컴플라이언스 대응 방안
+  + 24x365 무중단 운영·모니터링 체계 제안
+
+  Stack: Java · SpringBoot · MSA · API Gateway
+         K8s · Oracle · Grafana  (제안 대상 후보 기술)
+└────────────────────────────────────────────────────────────────┘
+```
+---
+<summary><h3>🟢 LINE Pay Plus </strong> <code>[2023.05 ~ 2026.07]</code></h3>
 
 ```bash
 ┌─ Project Info ─────────────────────────────────────────────────┐
